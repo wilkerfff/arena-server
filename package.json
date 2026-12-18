@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Servidor dedicado de pareamento e relay do Arena de Elementos (© 2026 Wilker)","engines":{"node":">=18"},"main":"server.js","name":"arena-de-elementos-server","scripts":{"start":"node server.js","test":"node test.js"},"type":"commonjs","version":"1.0.0"}
